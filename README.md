@@ -16,6 +16,8 @@
 * - Instalación y uso: pasos para clonar el repositorio, configurar el servidor y acceder al sistema.
 ================================================================================
 -->
+
+> -- En proceso --- Análisis OWASP TOP 10
 <p align="center"><img src="/public/img/domisoft.webp" width="200" alt="Domisoft Logo"/></p>
 
 <p align="center">
